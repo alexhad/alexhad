@@ -1,7 +1,9 @@
-👋 Hi, I’m @alexhad
+### Hi, I'm Alexandra
 
-👀 I’m interested in everything that is Frontend-related and love to learn new web technologies for fun
+I'm a product engineer and the founder of **[SuperGeek LTD](https://supergeek.ltd)**, an independent software & AI studio based in Cyprus.
 
-🌱 I’m currently conding mainly in React
+- I work across frontend and full-stack web, mostly with **TypeScript** and **React**, plus practical AI where it genuinely helps.
+- I like building focused, low-maintenance products: build once, keep them running quietly.
+- Always learning new web technologies, usually for fun.
 
-📫 You can reach me directly on hadjidaki.a@gmail.com
+Say hello at [hello@supergeek.ltd](mailto:hello@supergeek.ltd) · [supergeek.ltd](https://supergeek.ltd)
